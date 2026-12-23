@@ -1,0 +1,18 @@
+.vet-nav { background: #dddddd; padding: 12px; margin-bottom: 15px; }
+.vet-nav a { color: #205c3c; text-decoration: none; margin-right: 20px; font-weight: bold; display: inline-block; }
+.vet-nav a.active { border-bottom: 2px solid #287a50; }
+.vet-form { background: white; padding: 20px; border: 1px solid #cccccc; width: 450px; max-width: 100%; box-sizing: border-box; margin: 0 0 15px; }
+.vet-form label { display: block; margin-top: 12px; text-align: left; }
+.vet-form input, .vet-form select, .vet-form textarea { display: block; width: 100%; padding: 8px; margin-top: 5px; box-sizing: border-box; }
+.vet-form button { margin-top: 15px; }
+.vet-form .check-list label { display: inline-block; margin-right: 12px; }
+.vet-form .check-list input { display: inline; width: auto; }
+.vet-inline, .vet-filter { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 3px 0; padding: 0; width: auto; max-width: 100%; background: none; border: none; box-shadow: none; }
+.vet-inline input, .vet-inline select, .vet-filter input, .vet-filter select { width: auto; margin: 0; padding: 6px; }
+.form-error, .overdue { color: #cc0000; font-weight: bold; }
+.sev { padding: 2px 8px; border-radius: 10px; background: #dff0d8; font-size: 13px; }
+.sev-medium { background: #fff3b0; }
+.sev-high { background: #ffd0a0; }
+.sev-critical { background: #cc0000; color: white; }
+.growth-chart { width: 400px; max-width: 100%; background: white; border: 1px solid #cccccc; }
+@media print { .vet-nav, .vet-filter, nav { display: none; } }
